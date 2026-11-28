@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-11-28T08:30:17Z",
+  "updated_at_utc": "2026-11-28T17:13:28Z",
   "latest_trade_date_utc": "2026-11-27",
-  "latest_complete_trade_date_utc": "2026-11-26",
+  "latest_complete_trade_date_utc": "2026-11-27",
   "file_pattern": "data/<trade_date_utc>/<TOKEN>.json",
   "dates": {
     "2026-11-27": {
-      "status": "partial",
-      "fetched_at_utc": "2026-11-28T08:30:17Z",
+      "status": "complete",
+      "fetched_at_utc": "2026-11-28T17:13:28Z",
       "path": "data/2026-11-27/",
       "tokens": {
         "MARSCOIN": "complete",
-        "NIULAI": "partial",
+        "NIULAI": "complete",
         "HYPE": "complete",
-        "PONS": "partial"
+        "PONS": "complete"
       }
     },
     "2026-11-26": {
