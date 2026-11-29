@@ -2,7 +2,7 @@
   "token": "HYPE",
   "base_asset": "HYPE",
   "trade_date_utc": "2026-11-28",
-  "fetched_at_utc": "2026-11-29T01:42:37Z",
+  "fetched_at_utc": "2026-11-29T13:50:23Z",
   "spot": [
     {
       "symbol": "HYPEUSDC",
@@ -20,7 +20,7 @@
           "limit": 1
         },
         "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=HYPEUSDC&interval=1d&startTime=1795824000000&limit=1",
-        "retrieved_at_utc": "2026-11-29T01:42:47Z",
+        "retrieved_at_utc": "2026-11-29T13:50:32Z",
         "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
         "response_path": "$[0]",
         "field_map": {
@@ -54,7 +54,35 @@
         "close_time_utc": "2026-11-28T23:59:59.999000Z"
       },
       "validation": {
-        "archive_cross_check": "pending: official archive not published yet"
+        "archive_cross_check": "match",
+        "archive_provenance": {
+          "type": "official_archive_file",
+          "provider": "Binance (data.binance.vision)",
+          "url": "https://data.binance.vision/data/spot/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip",
+          "checksum_url": "https://data.binance.vision/data/spot/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip.CHECKSUM",
+          "sha256": "a322b39352dd9218398531169804617cbda005aae981d7b5bd21c3d762d9ee49",
+          "sha256_verified": true,
+          "file_in_zip": "HYPEUSDC-1d-2026-11-28.csv",
+          "csv_header": false,
+          "csv_line": 1,
+          "field_map": {
+            "open_time": "column 1",
+            "open": "column 2",
+            "high": "column 3",
+            "low": "column 4",
+            "close": "column 5",
+            "volume": "column 6",
+            "close_time": "column 7",
+            "quote_volume": "column 8",
+            "trades": "column 9",
+            "taker_buy_volume": "column 10",
+            "taker_buy_quote_volume": "column 11"
+          },
+          "timestamp_unit": "microseconds",
+          "retrieved_at_utc": "2026-11-29T13:50:33Z",
+          "docs": "https://github.com/binance/binance-public-data",
+          "verify": "curl -s 'https://data.binance.vision/data/spot/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip' -o kline.zip && curl -s 'https://data.binance.vision/data/spot/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip.CHECKSUM'; echo; sha256sum kline.zip && unzip -p kline.zip | sed -n '1p'"
+        }
       }
     },
     {
@@ -73,7 +101,7 @@
           "limit": 1
         },
         "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=HYPEUSDT&interval=1d&startTime=1795824000000&limit=1",
-        "retrieved_at_utc": "2026-11-29T01:42:48Z",
+        "retrieved_at_utc": "2026-11-29T13:50:33Z",
         "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
         "response_path": "$[0]",
         "field_map": {
@@ -107,16 +135,144 @@
         "close_time_utc": "2026-11-28T23:59:59.999000Z"
       },
       "validation": {
-        "archive_cross_check": "pending: official archive not published yet"
+        "archive_cross_check": "match",
+        "archive_provenance": {
+          "type": "official_archive_file",
+          "provider": "Binance (data.binance.vision)",
+          "url": "https://data.binance.vision/data/spot/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip",
+          "checksum_url": "https://data.binance.vision/data/spot/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip.CHECKSUM",
+          "sha256": "4f12c2bae7c3d113acf75899d5d6a13f87b50dabcb5d407ffa8d2d788256a32f",
+          "sha256_verified": true,
+          "file_in_zip": "HYPEUSDT-1d-2026-11-28.csv",
+          "csv_header": false,
+          "csv_line": 1,
+          "field_map": {
+            "open_time": "column 1",
+            "open": "column 2",
+            "high": "column 3",
+            "low": "column 4",
+            "close": "column 5",
+            "volume": "column 6",
+            "close_time": "column 7",
+            "quote_volume": "column 8",
+            "trades": "column 9",
+            "taker_buy_volume": "column 10",
+            "taker_buy_quote_volume": "column 11"
+          },
+          "timestamp_unit": "microseconds",
+          "retrieved_at_utc": "2026-11-29T13:50:34Z",
+          "docs": "https://github.com/binance/binance-public-data",
+          "verify": "curl -s 'https://data.binance.vision/data/spot/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip' -o kline.zip && curl -s 'https://data.binance.vision/data/spot/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip.CHECKSUM'; echo; sha256sum kline.zip && unzip -p kline.zip | sed -n '1p'"
+        }
       }
     }
   ],
-  "futures": [],
-  "status": "partial",
-  "pending": [
-    "spot HYPEUSDC 2026-11-28: official archive not published yet, cross-check pending",
-    "spot HYPEUSDT 2026-11-28: official archive not published yet, cross-check pending",
-    "futures HYPEUSDT 2026-11-28: official archive not published yet",
-    "futures HYPEUSDC 2026-11-28: official archive not published yet"
-  ]
+  "futures": [
+    {
+      "symbol": "HYPEUSDT",
+      "market": "usdm_perpetual",
+      "source": "https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip",
+      "provenance": {
+        "type": "official_archive_file",
+        "provider": "Binance (data.binance.vision)",
+        "url": "https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip",
+        "checksum_url": "https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip.CHECKSUM",
+        "sha256": "8f59e6aeecd8651394d314e51b92f17c4e2fd97361fa2fc706d487bc5c2456ec",
+        "sha256_verified": true,
+        "file_in_zip": "HYPEUSDT-1d-2026-11-28.csv",
+        "csv_header": true,
+        "csv_line": 2,
+        "field_map": {
+          "open_time": "column 1",
+          "open": "column 2",
+          "high": "column 3",
+          "low": "column 4",
+          "close": "column 5",
+          "volume": "column 6",
+          "close_time": "column 7",
+          "quote_volume": "column 8",
+          "trades": "column 9",
+          "taker_buy_volume": "column 10",
+          "taker_buy_quote_volume": "column 11"
+        },
+        "timestamp_unit": "milliseconds",
+        "retrieved_at_utc": "2026-11-29T13:50:35Z",
+        "docs": "https://github.com/binance/binance-public-data",
+        "verify": "curl -s 'https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip' -o kline.zip && curl -s 'https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDT/1d/HYPEUSDT-1d-2026-11-28.zip.CHECKSUM'; echo; sha256sum kline.zip && unzip -p kline.zip | sed -n '2p'"
+      },
+      "daily_kline": {
+        "open_time": 1795824000000,
+        "open": "63.52100",
+        "high": "64.72100",
+        "low": "61.90800",
+        "close": "62.73200",
+        "volume": "4859145.73",
+        "close_time": 1795910399999,
+        "quote_volume": "306480540.0424900",
+        "trades": 1346887,
+        "taker_buy_volume": "2375841.57",
+        "taker_buy_quote_volume": "149862518.6657900",
+        "open_time_utc": "2026-11-28T00:00:00Z",
+        "close_time_utc": "2026-11-28T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_sha256_verified": "8f59e6aeecd8651394d314e51b92f17c4e2fd97361fa2fc706d487bc5c2456ec",
+        "spot_close_diff_pct": 0.0446
+      }
+    },
+    {
+      "symbol": "HYPEUSDC",
+      "market": "usdm_perpetual",
+      "source": "https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip",
+      "provenance": {
+        "type": "official_archive_file",
+        "provider": "Binance (data.binance.vision)",
+        "url": "https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip",
+        "checksum_url": "https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip.CHECKSUM",
+        "sha256": "4580988a5afdcd901ebbdc0914eb6ee1fa84e9a00fc72774e822abfcc0a12765",
+        "sha256_verified": true,
+        "file_in_zip": "HYPEUSDC-1d-2026-11-28.csv",
+        "csv_header": true,
+        "csv_line": 2,
+        "field_map": {
+          "open_time": "column 1",
+          "open": "column 2",
+          "high": "column 3",
+          "low": "column 4",
+          "close": "column 5",
+          "volume": "column 6",
+          "close_time": "column 7",
+          "quote_volume": "column 8",
+          "trades": "column 9",
+          "taker_buy_volume": "column 10",
+          "taker_buy_quote_volume": "column 11"
+        },
+        "timestamp_unit": "milliseconds",
+        "retrieved_at_utc": "2026-11-29T13:50:35Z",
+        "docs": "https://github.com/binance/binance-public-data",
+        "verify": "curl -s 'https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip' -o kline.zip && curl -s 'https://data.binance.vision/data/futures/um/daily/klines/HYPEUSDC/1d/HYPEUSDC-1d-2026-11-28.zip.CHECKSUM'; echo; sha256sum kline.zip && unzip -p kline.zip | sed -n '2p'"
+      },
+      "daily_kline": {
+        "open_time": 1795824000000,
+        "open": "63.44000",
+        "high": "64.61900",
+        "low": "61.82300",
+        "close": "62.64500",
+        "volume": "172568.44",
+        "close_time": 1795910399999,
+        "quote_volume": "10867074.4872300",
+        "trades": 77055,
+        "taker_buy_volume": "80139.69",
+        "taker_buy_quote_volume": "5049620.4318600",
+        "open_time_utc": "2026-11-28T00:00:00Z",
+        "close_time_utc": "2026-11-28T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_sha256_verified": "4580988a5afdcd901ebbdc0914eb6ee1fa84e9a00fc72774e822abfcc0a12765",
+        "spot_close_diff_pct": 0.1355
+      }
+    }
+  ],
+  "status": "complete",
+  "pending": []
 }
