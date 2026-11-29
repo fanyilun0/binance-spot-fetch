@@ -1,0 +1,121 @@
+{
+  "token": "NIULAI",
+  "base_asset": "牛来",
+  "trade_date_utc": "2026-11-28",
+  "fetched_at_utc": "2026-11-29T01:42:37Z",
+  "spot": [
+    {
+      "symbol": "牛来USDT",
+      "market": "spot",
+      "source": "https://data-api.binance.vision/api/v3/klines",
+      "provenance": {
+        "type": "rest_api",
+        "provider": "Binance",
+        "method": "GET",
+        "endpoint": "https://data-api.binance.vision/api/v3/klines",
+        "params": {
+          "symbol": "牛来USDT",
+          "interval": "1d",
+          "startTime": 1795824000000,
+          "limit": 1
+        },
+        "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=%E7%89%9B%E6%9D%A5USDT&interval=1d&startTime=1795824000000&limit=1",
+        "retrieved_at_utc": "2026-11-29T01:42:43Z",
+        "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
+        "response_path": "$[0]",
+        "field_map": {
+          "open_time": "$[0][0]",
+          "open": "$[0][1]",
+          "high": "$[0][2]",
+          "low": "$[0][3]",
+          "close": "$[0][4]",
+          "volume": "$[0][5]",
+          "close_time": "$[0][6]",
+          "quote_volume": "$[0][7]",
+          "trades": "$[0][8]",
+          "taker_buy_volume": "$[0][9]",
+          "taker_buy_quote_volume": "$[0][10]"
+        },
+        "verify": "curl -s 'https://data-api.binance.vision/api/v3/klines?symbol=%E7%89%9B%E6%9D%A5USDT&interval=1d&startTime=1795824000000&limit=1'"
+      },
+      "daily_kline": {
+        "open_time": 1795824000000,
+        "open": "0.04829000",
+        "high": "0.04945000",
+        "low": "0.04600000",
+        "close": "0.04690000",
+        "volume": "58397128.00000000",
+        "close_time": 1795910399999,
+        "quote_volume": "2790821.58267000",
+        "trades": 30038,
+        "taker_buy_volume": "27049339.00000000",
+        "taker_buy_quote_volume": "1292089.23776000",
+        "open_time_utc": "2026-11-28T00:00:00Z",
+        "close_time_utc": "2026-11-28T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_cross_check": "pending: official archive not published yet"
+      }
+    },
+    {
+      "symbol": "牛来USDC",
+      "market": "spot",
+      "source": "https://data-api.binance.vision/api/v3/klines",
+      "provenance": {
+        "type": "rest_api",
+        "provider": "Binance",
+        "method": "GET",
+        "endpoint": "https://data-api.binance.vision/api/v3/klines",
+        "params": {
+          "symbol": "牛来USDC",
+          "interval": "1d",
+          "startTime": 1795824000000,
+          "limit": 1
+        },
+        "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=%E7%89%9B%E6%9D%A5USDC&interval=1d&startTime=1795824000000&limit=1",
+        "retrieved_at_utc": "2026-11-29T01:42:44Z",
+        "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
+        "response_path": "$[0]",
+        "field_map": {
+          "open_time": "$[0][0]",
+          "open": "$[0][1]",
+          "high": "$[0][2]",
+          "low": "$[0][3]",
+          "close": "$[0][4]",
+          "volume": "$[0][5]",
+          "close_time": "$[0][6]",
+          "quote_volume": "$[0][7]",
+          "trades": "$[0][8]",
+          "taker_buy_volume": "$[0][9]",
+          "taker_buy_quote_volume": "$[0][10]"
+        },
+        "verify": "curl -s 'https://data-api.binance.vision/api/v3/klines?symbol=%E7%89%9B%E6%9D%A5USDC&interval=1d&startTime=1795824000000&limit=1'"
+      },
+      "daily_kline": {
+        "open_time": 1795824000000,
+        "open": "0.04835000",
+        "high": "0.04943000",
+        "low": "0.04611000",
+        "close": "0.04690000",
+        "volume": "1526891.00000000",
+        "close_time": 1795910399999,
+        "quote_volume": "72986.41801000",
+        "trades": 414,
+        "taker_buy_volume": "816224.00000000",
+        "taker_buy_quote_volume": "39028.23854000",
+        "open_time_utc": "2026-11-28T00:00:00Z",
+        "close_time_utc": "2026-11-28T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_cross_check": "pending: official archive not published yet"
+      }
+    }
+  ],
+  "futures": [],
+  "status": "partial",
+  "pending": [
+    "spot 牛来USDT 2026-11-28: official archive not published yet, cross-check pending",
+    "spot 牛来USDC 2026-11-28: official archive not published yet, cross-check pending",
+    "futures 牛来USDT 2026-11-28: official archive not published yet"
+  ]
+}
