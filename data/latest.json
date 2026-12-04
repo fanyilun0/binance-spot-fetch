@@ -1,9 +1,31 @@
 {
-  "updated_at_utc": "2026-12-02T22:08:39Z",
-  "latest_trade_date_utc": "2026-12-01",
-  "latest_complete_trade_date_utc": "2026-12-01",
+  "updated_at_utc": "2026-12-04T01:32:17Z",
+  "latest_trade_date_utc": "2026-12-03",
+  "latest_complete_trade_date_utc": "2026-12-02",
   "file_pattern": "data/<trade_date_utc>/<TOKEN>.json",
   "dates": {
+    "2026-12-03": {
+      "status": "partial",
+      "fetched_at_utc": "2026-12-04T01:32:17Z",
+      "path": "data/2026-12-03/",
+      "tokens": {
+        "MARSCOIN": "partial",
+        "NIULAI": "partial",
+        "HYPE": "partial",
+        "PONS": "partial"
+      }
+    },
+    "2026-12-02": {
+      "status": "complete",
+      "fetched_at_utc": "2026-12-04T01:32:17Z",
+      "path": "data/2026-12-02/",
+      "tokens": {
+        "MARSCOIN": "complete",
+        "NIULAI": "complete",
+        "HYPE": "complete",
+        "PONS": "complete"
+      }
+    },
     "2026-12-01": {
       "status": "complete",
       "fetched_at_utc": "2026-12-02T22:08:39Z",
