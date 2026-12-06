@@ -1,0 +1,121 @@
+{
+  "token": "MARSCOIN",
+  "base_asset": "MARSCOIN",
+  "trade_date_utc": "2026-12-05",
+  "fetched_at_utc": "2026-12-06T01:55:52Z",
+  "spot": [
+    {
+      "symbol": "MARSCOINUSDT",
+      "market": "spot",
+      "source": "https://data-api.binance.vision/api/v3/klines",
+      "provenance": {
+        "type": "rest_api",
+        "provider": "Binance",
+        "method": "GET",
+        "endpoint": "https://data-api.binance.vision/api/v3/klines",
+        "params": {
+          "symbol": "MARSCOINUSDT",
+          "interval": "1d",
+          "startTime": 1796428800000,
+          "limit": 1
+        },
+        "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=MARSCOINUSDT&interval=1d&startTime=1796428800000&limit=1",
+        "retrieved_at_utc": "2026-12-06T01:55:54Z",
+        "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
+        "response_path": "$[0]",
+        "field_map": {
+          "open_time": "$[0][0]",
+          "open": "$[0][1]",
+          "high": "$[0][2]",
+          "low": "$[0][3]",
+          "close": "$[0][4]",
+          "volume": "$[0][5]",
+          "close_time": "$[0][6]",
+          "quote_volume": "$[0][7]",
+          "trades": "$[0][8]",
+          "taker_buy_volume": "$[0][9]",
+          "taker_buy_quote_volume": "$[0][10]"
+        },
+        "verify": "curl -s 'https://data-api.binance.vision/api/v3/klines?symbol=MARSCOINUSDT&interval=1d&startTime=1796428800000&limit=1'"
+      },
+      "daily_kline": {
+        "open_time": 1796428800000,
+        "open": "0.02620000",
+        "high": "0.03050000",
+        "low": "0.02510000",
+        "close": "0.02990000",
+        "volume": "229247121.40000000",
+        "close_time": 1796515199999,
+        "quote_volume": "6462009.15843000",
+        "trades": 40999,
+        "taker_buy_volume": "116058748.70000000",
+        "taker_buy_quote_volume": "3277983.13859000",
+        "open_time_utc": "2026-12-05T00:00:00Z",
+        "close_time_utc": "2026-12-05T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_cross_check": "pending: official archive not published yet"
+      }
+    },
+    {
+      "symbol": "MARSCOINUSDC",
+      "market": "spot",
+      "source": "https://data-api.binance.vision/api/v3/klines",
+      "provenance": {
+        "type": "rest_api",
+        "provider": "Binance",
+        "method": "GET",
+        "endpoint": "https://data-api.binance.vision/api/v3/klines",
+        "params": {
+          "symbol": "MARSCOINUSDC",
+          "interval": "1d",
+          "startTime": 1796428800000,
+          "limit": 1
+        },
+        "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=MARSCOINUSDC&interval=1d&startTime=1796428800000&limit=1",
+        "retrieved_at_utc": "2026-12-06T01:55:55Z",
+        "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
+        "response_path": "$[0]",
+        "field_map": {
+          "open_time": "$[0][0]",
+          "open": "$[0][1]",
+          "high": "$[0][2]",
+          "low": "$[0][3]",
+          "close": "$[0][4]",
+          "volume": "$[0][5]",
+          "close_time": "$[0][6]",
+          "quote_volume": "$[0][7]",
+          "trades": "$[0][8]",
+          "taker_buy_volume": "$[0][9]",
+          "taker_buy_quote_volume": "$[0][10]"
+        },
+        "verify": "curl -s 'https://data-api.binance.vision/api/v3/klines?symbol=MARSCOINUSDC&interval=1d&startTime=1796428800000&limit=1'"
+      },
+      "daily_kline": {
+        "open_time": 1796428800000,
+        "open": "0.02620000",
+        "high": "0.03150000",
+        "low": "0.02480000",
+        "close": "0.02970000",
+        "volume": "12170711.20000000",
+        "close_time": 1796515199999,
+        "quote_volume": "347424.08387000",
+        "trades": 1426,
+        "taker_buy_volume": "4221854.60000000",
+        "taker_buy_quote_volume": "119172.93370000",
+        "open_time_utc": "2026-12-05T00:00:00Z",
+        "close_time_utc": "2026-12-05T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_cross_check": "pending: official archive not published yet"
+      }
+    }
+  ],
+  "futures": [],
+  "status": "partial",
+  "pending": [
+    "spot MARSCOINUSDT 2026-12-05: official archive not published yet, cross-check pending",
+    "spot MARSCOINUSDC 2026-12-05: official archive not published yet, cross-check pending",
+    "futures MARSCOINUSDT 2026-12-05: official archive not published yet"
+  ]
+}
