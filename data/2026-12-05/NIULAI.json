@@ -2,7 +2,7 @@
   "token": "NIULAI",
   "base_asset": "牛来",
   "trade_date_utc": "2026-12-05",
-  "fetched_at_utc": "2026-12-06T01:55:52Z",
+  "fetched_at_utc": "2026-12-06T13:59:55Z",
   "spot": [
     {
       "symbol": "牛来USDT",
@@ -20,7 +20,7 @@
           "limit": 1
         },
         "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=%E7%89%9B%E6%9D%A5USDT&interval=1d&startTime=1796428800000&limit=1",
-        "retrieved_at_utc": "2026-12-06T01:55:57Z",
+        "retrieved_at_utc": "2026-12-06T14:00:00Z",
         "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
         "response_path": "$[0]",
         "field_map": {
@@ -54,7 +54,35 @@
         "close_time_utc": "2026-12-05T23:59:59.999000Z"
       },
       "validation": {
-        "archive_cross_check": "pending: official archive not published yet"
+        "archive_cross_check": "match",
+        "archive_provenance": {
+          "type": "official_archive_file",
+          "provider": "Binance (data.binance.vision)",
+          "url": "https://data.binance.vision/data/spot/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip",
+          "checksum_url": "https://data.binance.vision/data/spot/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip.CHECKSUM",
+          "sha256": "9b22f6916d2cea742ff36c3b01ec03297b5e8ec4174a29051230d9bb145f2bff",
+          "sha256_verified": true,
+          "file_in_zip": "牛来USDT-1d-2026-12-05.csv",
+          "csv_header": false,
+          "csv_line": 1,
+          "field_map": {
+            "open_time": "column 1",
+            "open": "column 2",
+            "high": "column 3",
+            "low": "column 4",
+            "close": "column 5",
+            "volume": "column 6",
+            "close_time": "column 7",
+            "quote_volume": "column 8",
+            "trades": "column 9",
+            "taker_buy_volume": "column 10",
+            "taker_buy_quote_volume": "column 11"
+          },
+          "timestamp_unit": "microseconds",
+          "retrieved_at_utc": "2026-12-06T14:00:00Z",
+          "docs": "https://github.com/binance/binance-public-data",
+          "verify": "curl -s 'https://data.binance.vision/data/spot/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip' -o kline.zip && curl -s 'https://data.binance.vision/data/spot/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip.CHECKSUM'; echo; sha256sum kline.zip && unzip -p kline.zip | sed -n '1p'"
+        }
       }
     },
     {
@@ -73,7 +101,7 @@
           "limit": 1
         },
         "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=%E7%89%9B%E6%9D%A5USDC&interval=1d&startTime=1796428800000&limit=1",
-        "retrieved_at_utc": "2026-12-06T01:55:58Z",
+        "retrieved_at_utc": "2026-12-06T14:00:01Z",
         "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
         "response_path": "$[0]",
         "field_map": {
@@ -107,15 +135,92 @@
         "close_time_utc": "2026-12-05T23:59:59.999000Z"
       },
       "validation": {
-        "archive_cross_check": "pending: official archive not published yet"
+        "archive_cross_check": "match",
+        "archive_provenance": {
+          "type": "official_archive_file",
+          "provider": "Binance (data.binance.vision)",
+          "url": "https://data.binance.vision/data/spot/daily/klines/%E7%89%9B%E6%9D%A5USDC/1d/%E7%89%9B%E6%9D%A5USDC-1d-2026-12-05.zip",
+          "checksum_url": "https://data.binance.vision/data/spot/daily/klines/%E7%89%9B%E6%9D%A5USDC/1d/%E7%89%9B%E6%9D%A5USDC-1d-2026-12-05.zip.CHECKSUM",
+          "sha256": "4e8add4fa39295bf638ad67de0d9ea90ca44483db1c254075bd882a9efb60036",
+          "sha256_verified": true,
+          "file_in_zip": "牛来USDC-1d-2026-12-05.csv",
+          "csv_header": false,
+          "csv_line": 1,
+          "field_map": {
+            "open_time": "column 1",
+            "open": "column 2",
+            "high": "column 3",
+            "low": "column 4",
+            "close": "column 5",
+            "volume": "column 6",
+            "close_time": "column 7",
+            "quote_volume": "column 8",
+            "trades": "column 9",
+            "taker_buy_volume": "column 10",
+            "taker_buy_quote_volume": "column 11"
+          },
+          "timestamp_unit": "microseconds",
+          "retrieved_at_utc": "2026-12-06T14:00:03Z",
+          "docs": "https://github.com/binance/binance-public-data",
+          "verify": "curl -s 'https://data.binance.vision/data/spot/daily/klines/%E7%89%9B%E6%9D%A5USDC/1d/%E7%89%9B%E6%9D%A5USDC-1d-2026-12-05.zip' -o kline.zip && curl -s 'https://data.binance.vision/data/spot/daily/klines/%E7%89%9B%E6%9D%A5USDC/1d/%E7%89%9B%E6%9D%A5USDC-1d-2026-12-05.zip.CHECKSUM'; echo; sha256sum kline.zip && unzip -p kline.zip | sed -n '1p'"
+        }
       }
     }
   ],
-  "futures": [],
-  "status": "partial",
-  "pending": [
-    "spot 牛来USDT 2026-12-05: official archive not published yet, cross-check pending",
-    "spot 牛来USDC 2026-12-05: official archive not published yet, cross-check pending",
-    "futures 牛来USDT 2026-12-05: official archive not published yet"
-  ]
+  "futures": [
+    {
+      "symbol": "牛来USDT",
+      "market": "usdm_perpetual",
+      "source": "https://data.binance.vision/data/futures/um/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip",
+      "provenance": {
+        "type": "official_archive_file",
+        "provider": "Binance (data.binance.vision)",
+        "url": "https://data.binance.vision/data/futures/um/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip",
+        "checksum_url": "https://data.binance.vision/data/futures/um/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip.CHECKSUM",
+        "sha256": "d789afeef19fce9472fa86ea38bc81c114829fec55633f9d3b8e3cdb728c368e",
+        "sha256_verified": true,
+        "file_in_zip": "牛来USDT-1d-2026-12-05.csv",
+        "csv_header": true,
+        "csv_line": 2,
+        "field_map": {
+          "open_time": "column 1",
+          "open": "column 2",
+          "high": "column 3",
+          "low": "column 4",
+          "close": "column 5",
+          "volume": "column 6",
+          "close_time": "column 7",
+          "quote_volume": "column 8",
+          "trades": "column 9",
+          "taker_buy_volume": "column 10",
+          "taker_buy_quote_volume": "column 11"
+        },
+        "timestamp_unit": "milliseconds",
+        "retrieved_at_utc": "2026-12-06T14:00:03Z",
+        "docs": "https://github.com/binance/binance-public-data",
+        "verify": "curl -s 'https://data.binance.vision/data/futures/um/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip' -o kline.zip && curl -s 'https://data.binance.vision/data/futures/um/daily/klines/%E7%89%9B%E6%9D%A5USDT/1d/%E7%89%9B%E6%9D%A5USDT-1d-2026-12-05.zip.CHECKSUM'; echo; sha256sum kline.zip && unzip -p kline.zip | sed -n '2p'"
+      },
+      "daily_kline": {
+        "open_time": 1796428800000,
+        "open": "0.0300100",
+        "high": "0.0323800",
+        "low": "0.0274900",
+        "close": "0.0295600",
+        "volume": "470406847",
+        "close_time": 1796515199999,
+        "quote_volume": "14090548.6929900",
+        "trades": 195426,
+        "taker_buy_volume": "229726440",
+        "taker_buy_quote_volume": "6884627.2905900",
+        "open_time_utc": "2026-12-05T00:00:00Z",
+        "close_time_utc": "2026-12-05T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_sha256_verified": "d789afeef19fce9472fa86ea38bc81c114829fec55633f9d3b8e3cdb728c368e",
+        "spot_close_diff_pct": 0.1351
+      }
+    }
+  ],
+  "status": "complete",
+  "pending": []
 }
