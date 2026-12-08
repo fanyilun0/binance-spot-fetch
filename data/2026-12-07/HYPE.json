@@ -1,0 +1,122 @@
+{
+  "token": "HYPE",
+  "base_asset": "HYPE",
+  "trade_date_utc": "2026-12-07",
+  "fetched_at_utc": "2026-12-08T02:39:27Z",
+  "spot": [
+    {
+      "symbol": "HYPEUSDC",
+      "market": "spot",
+      "source": "https://data-api.binance.vision/api/v3/klines",
+      "provenance": {
+        "type": "rest_api",
+        "provider": "Binance",
+        "method": "GET",
+        "endpoint": "https://data-api.binance.vision/api/v3/klines",
+        "params": {
+          "symbol": "HYPEUSDC",
+          "interval": "1d",
+          "startTime": 1796601600000,
+          "limit": 1
+        },
+        "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=HYPEUSDC&interval=1d&startTime=1796601600000&limit=1",
+        "retrieved_at_utc": "2026-12-08T02:39:36Z",
+        "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
+        "response_path": "$[0]",
+        "field_map": {
+          "open_time": "$[0][0]",
+          "open": "$[0][1]",
+          "high": "$[0][2]",
+          "low": "$[0][3]",
+          "close": "$[0][4]",
+          "volume": "$[0][5]",
+          "close_time": "$[0][6]",
+          "quote_volume": "$[0][7]",
+          "trades": "$[0][8]",
+          "taker_buy_volume": "$[0][9]",
+          "taker_buy_quote_volume": "$[0][10]"
+        },
+        "verify": "curl -s 'https://data-api.binance.vision/api/v3/klines?symbol=HYPEUSDC&interval=1d&startTime=1796601600000&limit=1'"
+      },
+      "daily_kline": {
+        "open_time": 1796601600000,
+        "open": "62.40000000",
+        "high": "63.39000000",
+        "low": "57.23000000",
+        "close": "57.78000000",
+        "volume": "145828.55200000",
+        "close_time": 1796687999999,
+        "quote_volume": "8769688.59923000",
+        "trades": 36363,
+        "taker_buy_volume": "74737.29200000",
+        "taker_buy_quote_volume": "4462109.75008000",
+        "open_time_utc": "2026-12-07T00:00:00Z",
+        "close_time_utc": "2026-12-07T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_cross_check": "pending: official archive not published yet"
+      }
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "market": "spot",
+      "source": "https://data-api.binance.vision/api/v3/klines",
+      "provenance": {
+        "type": "rest_api",
+        "provider": "Binance",
+        "method": "GET",
+        "endpoint": "https://data-api.binance.vision/api/v3/klines",
+        "params": {
+          "symbol": "HYPEUSDT",
+          "interval": "1d",
+          "startTime": 1796601600000,
+          "limit": 1
+        },
+        "request_url": "https://data-api.binance.vision/api/v3/klines?symbol=HYPEUSDT&interval=1d&startTime=1796601600000&limit=1",
+        "retrieved_at_utc": "2026-12-08T02:39:37Z",
+        "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data",
+        "response_path": "$[0]",
+        "field_map": {
+          "open_time": "$[0][0]",
+          "open": "$[0][1]",
+          "high": "$[0][2]",
+          "low": "$[0][3]",
+          "close": "$[0][4]",
+          "volume": "$[0][5]",
+          "close_time": "$[0][6]",
+          "quote_volume": "$[0][7]",
+          "trades": "$[0][8]",
+          "taker_buy_volume": "$[0][9]",
+          "taker_buy_quote_volume": "$[0][10]"
+        },
+        "verify": "curl -s 'https://data-api.binance.vision/api/v3/klines?symbol=HYPEUSDT&interval=1d&startTime=1796601600000&limit=1'"
+      },
+      "daily_kline": {
+        "open_time": 1796601600000,
+        "open": "62.46000000",
+        "high": "63.42000000",
+        "low": "57.21000000",
+        "close": "57.81000000",
+        "volume": "856572.56500000",
+        "close_time": 1796687999999,
+        "quote_volume": "51851747.23739000",
+        "trades": 187214,
+        "taker_buy_volume": "463708.49400000",
+        "taker_buy_quote_volume": "28074982.85861000",
+        "open_time_utc": "2026-12-07T00:00:00Z",
+        "close_time_utc": "2026-12-07T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_cross_check": "pending: official archive not published yet"
+      }
+    }
+  ],
+  "futures": [],
+  "status": "partial",
+  "pending": [
+    "spot HYPEUSDC 2026-12-07: official archive not published yet, cross-check pending",
+    "spot HYPEUSDT 2026-12-07: official archive not published yet, cross-check pending",
+    "futures HYPEUSDT 2026-12-07: official archive not published yet",
+    "futures HYPEUSDC 2026-12-07: official archive not published yet"
+  ]
+}
