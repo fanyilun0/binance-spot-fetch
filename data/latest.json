@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T11:17:43Z",
+  "updated_at_utc": "2026-12-17T18:06:15Z",
   "latest_trade_date_utc": "2026-12-16",
   "latest_complete_trade_date_utc": "2026-12-16",
   "file_pattern": "data/<trade_date_utc>/<TOKEN>.json",
