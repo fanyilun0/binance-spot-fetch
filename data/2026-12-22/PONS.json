@@ -2,11 +2,61 @@
   "token": "PONS",
   "base_asset": "PONS",
   "trade_date_utc": "2026-12-22",
-  "fetched_at_utc": "2026-12-23T00:49:45Z",
+  "fetched_at_utc": "2026-12-23T16:02:47Z",
   "spot": [],
-  "futures": [],
-  "status": "partial",
-  "pending": [
-    "futures PONSUSDT 2026-12-22: official archive not published yet"
-  ]
+  "futures": [
+    {
+      "symbol": "PONSUSDT",
+      "market": "usdm_perpetual",
+      "source": "https://data.binance.vision/data/futures/um/daily/klines/PONSUSDT/1d/PONSUSDT-1d-2026-12-22.zip",
+      "provenance": {
+        "type": "official_archive_file",
+        "provider": "Binance (data.binance.vision)",
+        "url": "https://data.binance.vision/data/futures/um/daily/klines/PONSUSDT/1d/PONSUSDT-1d-2026-12-22.zip",
+        "checksum_url": "https://data.binance.vision/data/futures/um/daily/klines/PONSUSDT/1d/PONSUSDT-1d-2026-12-22.zip.CHECKSUM",
+        "sha256": "d863b6b51538d41acc58b74a0a49e1f5ee28c9556a5bb86684aff8085003b1fb",
+        "sha256_verified": true,
+        "file_in_zip": "PONSUSDT-1d-2026-12-22.csv",
+        "csv_header": true,
+        "csv_line": 2,
+        "field_map": {
+          "open_time": "column 1",
+          "open": "column 2",
+          "high": "column 3",
+          "low": "column 4",
+          "close": "column 5",
+          "volume": "column 6",
+          "close_time": "column 7",
+          "quote_volume": "column 8",
+          "trades": "column 9",
+          "taker_buy_volume": "column 10",
+          "taker_buy_quote_volume": "column 11"
+        },
+        "timestamp_unit": "milliseconds",
+        "retrieved_at_utc": "2026-12-23T16:02:58Z",
+        "docs": "https://github.com/binance/binance-public-data",
+        "verify": "curl -s 'https://data.binance.vision/data/futures/um/daily/klines/PONSUSDT/1d/PONSUSDT-1d-2026-12-22.zip' -o kline.zip && curl -s 'https://data.binance.vision/data/futures/um/daily/klines/PONSUSDT/1d/PONSUSDT-1d-2026-12-22.zip.CHECKSUM'; echo; sha256sum kline.zip && unzip -p kline.zip | sed -n '2p'"
+      },
+      "daily_kline": {
+        "open_time": 1797897600000,
+        "open": "0.1413000",
+        "high": "0.1432000",
+        "low": "0.1221000",
+        "close": "0.1345000",
+        "volume": "149955083",
+        "close_time": 1797983999999,
+        "quote_volume": "19941785.6712000",
+        "trades": 199662,
+        "taker_buy_volume": "71510014",
+        "taker_buy_quote_volume": "9512417.8242000",
+        "open_time_utc": "2026-12-22T00:00:00Z",
+        "close_time_utc": "2026-12-22T23:59:59.999000Z"
+      },
+      "validation": {
+        "archive_sha256_verified": "d863b6b51538d41acc58b74a0a49e1f5ee28c9556a5bb86684aff8085003b1fb"
+      }
+    }
+  ],
+  "status": "complete",
+  "pending": []
 }
