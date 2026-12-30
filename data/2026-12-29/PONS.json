@@ -1,0 +1,12 @@
+{
+  "token": "PONS",
+  "base_asset": "PONS",
+  "trade_date_utc": "2026-12-29",
+  "fetched_at_utc": "2026-12-30T07:24:31Z",
+  "spot": [],
+  "futures": [],
+  "status": "partial",
+  "pending": [
+    "futures PONSUSDT 2026-12-29: official archive not published yet"
+  ]
+}
