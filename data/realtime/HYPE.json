@@ -2,8 +2,8 @@
   "version": 2,
   "token": "HYPE",
   "source_policy": "exchange_official_only",
-  "capture_started_at_utc": "2027-01-02T01:44:00Z",
-  "capture_completed_at_utc": "2027-01-02T01:44:04Z",
+  "capture_started_at_utc": "2027-01-02T11:48:52Z",
+  "capture_completed_at_utc": "2027-01-02T11:48:55Z",
   "status": "partial",
   "successful_markets": 3,
   "markets": {
@@ -14,13 +14,13 @@
       "symbol": "HYPEUSDT",
       "base": "HYPE",
       "quote": "USDT",
-      "price": "69.55000000",
+      "price": "68.38000000",
       "price_type": "last",
-      "observed_at_utc": "2027-01-02T01:44:01Z",
-      "request_latency_ms": 1021,
+      "observed_at_utc": "2027-01-02T11:48:53Z",
+      "request_latency_ms": 435,
       "source_url": "https://data-api.binance.vision/api/v3/ticker/price?symbol=HYPEUSDT",
-      "change_pct_24h": "-0.301",
-      "stats_observed_at_utc": "2027-01-02T01:44:02Z",
+      "change_pct_24h": "-4.417",
+      "stats_observed_at_utc": "2027-01-02T11:48:53Z",
       "stats_source_url": "https://data-api.binance.vision/api/v3/ticker/24hr?symbol=HYPEUSDT"
     },
     "binance_perp_hypeusdt": {
@@ -38,10 +38,10 @@
       "symbol": "@107",
       "base": "HYPE",
       "quote": "USDC",
-      "price": "69.4765",
+      "price": "68.2795",
       "price_type": "mid",
-      "observed_at_utc": "2027-01-02T01:44:03Z",
-      "request_latency_ms": 624,
+      "observed_at_utc": "2027-01-02T11:48:55Z",
+      "request_latency_ms": 382,
       "token_index": 150,
       "token_id": "0x0d01dc56dcaaca66ad901c959b4011ec",
       "asset_index": 107,
@@ -49,7 +49,7 @@
       "request_body": {
         "type": "spotMetaAndAssetCtxs"
       },
-      "prev_day_price": "69.736"
+      "prev_day_price": "71.339"
     },
     "hyperliquid_perp_hype": {
       "status": "ok",
@@ -58,18 +58,18 @@
       "symbol": "HYPE",
       "base": "HYPE",
       "quote": "USDC",
-      "price": "69.4205",
+      "price": "68.2465",
       "price_type": "mid",
-      "observed_at_utc": "2027-01-02T01:44:04Z",
-      "request_latency_ms": 455,
+      "observed_at_utc": "2027-01-02T11:48:55Z",
+      "request_latency_ms": 325,
       "source_url": "https://api.hyperliquid.xyz/info",
       "request_body": {
         "type": "metaAndAssetCtxs"
       },
-      "markPx": "69.415",
+      "markPx": "68.247",
       "funding": "0.0000125",
-      "openInterest": "17630683.0999999978",
-      "prevDayPx": "69.686",
+      "openInterest": "17416743.9799999967",
+      "prevDayPx": "71.314",
       "funding_rate": "0.0000125",
       "funding_interval": "hourly"
     }
